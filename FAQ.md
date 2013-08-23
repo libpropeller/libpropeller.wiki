@@ -10,4 +10,7 @@ There's a whole page for that [here](https://github.com/libpropeller/libpropelle
 libpropeller makes extensive use of symbolic links instead of hard files. This prevents problems with multiple copies of a file in the repository, but it does add some complexity. If your hard drive format doesn't support symlinks then you'll have to manually copy the files. Files that are typically symlink'd are makefiles and run scripts.
 
 ## Where can I find the webpage API documentation?
-...
+https://rawgithub.com/libpropeller/libpropeller.docs/master/html/index.html
+
+## Why is the documentation in a separate repository?
+The documentation takes up a bunch of space and has lot's of binary files. By putting it in a different repository we reserve the option to delete the docs and start from scratch. We don't care too much about the history, but we do like to keep everything in one place (Github).
