@@ -17,9 +17,12 @@ FullDulpexSerial | Deprecated | See Serial for a better object.
 GPSParser | Silver |
 I2C | Silver+ |
 I2CBase | Silver+ |
+L3GD20 | Silver |
+LSM303DLHC | Silver |
 MAX17048 | Silver |
 MCP3208 | Silver |
 MS5611 | Silver- |
+MTK3339 | Bronze+ | Good code, but no unit testing available
 Numbers | Silver |
 PCF8523 | Silver |
 Pin | Silver+ |
