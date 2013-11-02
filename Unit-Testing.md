@@ -46,5 +46,54 @@ ms5611:             9 Tests 0 Failures 0 Ignored
 FAIL
 ```
 
+The unit tester pins are assigned as follows:
 
+|Pin|Function|
+|---|-----|
+|0|I2C SCL|
+|1|I2C SDA|
+|2|MCP3208 |
+|3|MCP3208 |
+|4|MCP3208 |
+|5|SQW Wave|
+|6||
+|7||
+|8||
+|9||
+|10|SD DO|
+|11|SD CLK|
+|12|SD DI|
+|13|SD CS|
+|14||
+|15||
+|16||
+|17||
+|18|Connected to P19 via a 10k resistor|
+|19|Connected to P18 via a 10k resistor|
+|20|Connected to P21 via a 10k resistor|
+|21|Connected to P22 via a 10k resistor|
+|22||
+|23||
+|24||
+|25||
+|26||
+|27||
+|28|EEPROM SCL|
+|29|EEPROM SDA|
+|30|USB (not for testing)|
+|31|USB (not for testing)|
 
+	
+
+The MCP3208 is connected as follows:
+
+| Channel | Voltage |
+|---------|---------|
+| 0 | |
+| 1 | |
+| 2 | |
+| 3 | |
+| 4 | 5v /2 |
+| 5 | 3.3v / 2 |
+| 6 | GND |
+| 7 | 3.3v |
