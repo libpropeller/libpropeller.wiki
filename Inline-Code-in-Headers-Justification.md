@@ -34,7 +34,21 @@ Beta2            22224	21720	504
 ```
 From the data it's clear that inline code does not increase the final binary size, except in a few minor and rare cases.
 
-The third reason is personal: inline code makes the header harder to read, which reduces it's value as documentation. Java programmers get by just fine with inline code in their headers, don't they? And the classes shouldn't be that large anyway, otherwise they should be refactored. But if you're looking for documentation, look no further than the Doxygen generated API webpages.
+But what about in an actual project. Surely it can't work there, right? Well, it does. The following numbers are based on a project with 4 high level classes that make use of the classes above. Each class was inlined in turn, and the code size recorded.
+```
+#!
+Class           Code Size
+(start)         20148 bytes
+Class 1         19788
+Class 2         19756
+Class 3         19460
+Class 4         19368
+---------------------
+(savings)       780
+```
+In this actual project we were able to save almost 800 bytes just by inlining 4 classes. This, plus whatever we have already saved by inlining all the lower level classes.
+
+The third reason for inlining is personal: inline code makes the header harder to read, which reduces it's value as documentation. Java programmers get by just fine with inline code in their headers, don't they? And the classes shouldn't be that large anyway, otherwise they should be refactored. But if you're looking for documentation, look no further than the Doxygen generated API webpages.
 
 Finally, opponents present the precompiled libraries. The problem with those is that they hide the source code, and they have to be compiled. This is an issue for the Propeller where you might have several incompatible compile time options that you want to use. The library provided would have to provide a library for each combination of options such as -cmm, -lmm, etc. This is a hassle, so we don't do it.
 
