@@ -1,4 +1,4 @@
-Unit testing is done with a modified version of the [Unity unit testing framework](https://github.com/ThrowTheSwitch/Unity). You can find a Unity tutorial [here](http://throwtheswitch.org/white-papers/unity-intro.html) and a printable list of all the options [here](https://github.com/ThrowTheSwitch/Unity/blob/master/docs/Unity%20Summary.pdf?raw=true).
+Unit testing is done with a modified version of the [Unity unit testing framework](https://github.com/ThrowTheSwitch/Unity). You can find a Unity tutorial [here](http://throwtheswitch.squarespace.com/white-papers/unity-intro.html) and a printable list of all the options [here](https://github.com/ThrowTheSwitch/Unity/blob/master/docs/Unity%20Summary.pdf?raw=true).
 
 In order to work more efficiently with libpropeller we've made some changes to the original Unity:
 
